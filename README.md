@@ -1,223 +1,190 @@
 
-<!-- ====================================================== -->
-<!-- SAHRIAL EFENDI | MIDNIGHT BLUE DEVELOPER PROFILE -->
-<!-- ====================================================== -->
-
-<!-- HEADER -->
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:061426,45:123E70,75:087CA7,100:38C8F5&height=230&section=header&text=SAHRIAL%20EFENDI&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20DEVELOPER%20%7C%20DEVELOPER%20%26%20EDUCATOR&descAlignY=60&descSize=15&animation=fadeIn" alt="Sahrial Efendi Header"/>
-</div>
-
-<!-- INTRO -->
-<div align="center">
-
-  <h3>BUILDING IDEAS. CREATING IMPACT.</h3>
-
-  Software Developer · Developer & Educator
-
-  Informatics and Computer Education Student  
-  UIN Sjech M. Djamil Djambek Bukittinggi · Indonesia
-
-  <br/>
-
-  <a href="https://sahrialefendi.github.io/Portofolio/">
-    <img src="https://img.shields.io/badge/EXPLORE%20MY%20PORTFOLIO-1686D9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Explore Portfolio"/>
-  </a>
-
-  <br/><br/>
-
-  <a href="https://github.com/sahrialefendi">
-    <img src="https://img.shields.io/badge/GitHub-071426?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/sahrial-efendi-965ba2351/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-
-</div>
-
----
-
-<!-- ABOUT -->
-## 01 / ABOUT ME
-
-Hello! I'm **Sahrial Efendi**, an Informatics and Computer Education student with an interest in software development, technology, and education.
-
-I enjoy transforming ideas into practical digital solutions through web and mobile application development.
-
-My goal is to combine technology, creativity, and education to create meaningful digital experiences.
-
-- Currently developing web and mobile applications.
-- Exploring Android Development and Laravel.
-- Interested in Software Engineering and Educational Technology.
-- Continuously learning and building new projects.
-
----
-
-<!-- TECHNOLOGY -->
-## 02 / TECHNOLOGY STACK
+<!-- ================================================= -->
+<!-- SAHRIAL EFENDI | PREMIUM BLACK GITHUB PROFILE     -->
+<!-- ================================================= -->
 
 <div align="center">
 
-  <h3>01 — MOBILE DEVELOPMENT</h3>
-
-  <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,firebase&theme=dark" alt="Kotlin Android Studio Firebase"/>
-
-  <br/>
-
-  <h3>02 — WEB DEVELOPMENT</h3>
-
-  <img src="https://skillicons.dev/icons?i=php,laravel,html,css,bootstrap,js&theme=dark" alt="PHP Laravel HTML CSS Bootstrap JavaScript"/>
-
-  <br/>
-
-  <h3>03 — DATABASE & DEVELOPMENT TOOLS</h3>
-
-  <img src="https://skillicons.dev/icons?i=mysql,sqlite,git,github,vscode,postman,blender&theme=dark" alt="MySQL SQLite Git GitHub VS Code Postman Blender"/>
-
-</div>
-
----
-
-<!-- PROJECTS -->
-## 03 / SELECTED PROJECTS
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 01. RUANG PINTAR
-
-**Web-Based E-Learning System**
-
-A web application project focused on digital learning and educational management.
-
-**TECHNOLOGY**
-
-<img src="https://skillicons.dev/icons?i=php,laravel,mysql&theme=dark" alt="PHP Laravel MySQL" height="40"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:171717,100:303030&height=180&section=header&text=SAHRIAL%20EFENDI&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20DEVELOPER%20%7C%20DEVELOPER%20%26%20EDUCATOR&descSize=13&descAlignY=60&animation=fadeIn" width="100%" />
 
 <br/>
 
-<a href="https://github.com/sahrialefendi/ruang-pintar">
-  <img src="https://img.shields.io/badge/VIEW%20SOURCE-1686D9?style=for-the-badge&logo=github&logoColor=white" alt="Ruang Pintar"/>
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=BBBBBB&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+profile.;I+build+digital+experiences.;Learning%2C+building%2C+and+growing.;Turning+ideas+into+real+solutions." alt="Typing animation" />
 
-</td>
-<td width="50%" valign="top">
-
-### 02. RIAL KOST
-
-**Android Boarding House Management**
-
-An Android application project for managing boarding house information, rooms, tenants, and administrative activities.
-
-**TECHNOLOGY**
-
-<img src="https://skillicons.dev/icons?i=kotlin,androidstudio,firebase&theme=dark" alt="Kotlin Android Firebase" height="40"/>
-
-<br/>
-
-<a href="https://github.com/sahrialefendi/rial-kost">
-  <img src="https://img.shields.io/badge/VIEW%20SOURCE-1686D9?style=for-the-badge&logo=github&logoColor=white" alt="RIAL KOST"/>
-</a>
-
-</td>
-</tr>
-<tr>
-<td colspan="2">
-
-### 03. PERSONAL PORTFOLIO
-
-**Personal Website & Developer Portfolio**
-
-My personal website to introduce myself, showcase selected projects, present my technical interests, and share my journey in technology.
-
-**LIVE WEBSITE**
+<br/><br/>
 
 <a href="https://sahrialefendi.github.io/Portofolio/">
-  <img src="https://img.shields.io/badge/VISIT%20MY%20PORTFOLIO-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=071426" alt="Visit Portfolio"/>
+  <img src="https://img.shields.io/badge/EXPLORE%20MY%20PORTFOLIO-FFFFFF?style=for-the-badge&logo=googlechrome&logoColor=000000" />
+</a>
+&nbsp;
+<a href="https://github.com/sahrialefendi">
+  <img src="https://img.shields.io/badge/GITHUB-242424?style=for-the-badge&logo=github&logoColor=FFFFFF" />
+</a>
+&nbsp;
+<a href="https://www.linkedin.com/in/sahrial-efendi-965ba2351/">
+  <img src="https://img.shields.io/badge/LINKEDIN-242424?style=for-the-badge&logo=linkedin&logoColor=FFFFFF" />
 </a>
 
-<a href="https://github.com/sahrialefendi/Portofolio">
-  <img src="https://img.shields.io/badge/SOURCE%20CODE-163A63?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio Source"/>
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=sahrialefendi&label=PROFILE%20VIEWS&color=555555&style=flat" alt="Profile views" />
+
+</div>
+
+---
+
+## ABOUT ME
+
+```text
+Name       : Sahrial Efendi
+Role       : Software Developer
+             Developer & Educator
+Education  : Informatics and Computer Engineering Education
+University : UIN Sjech M. Djamil Djambek Bukittinggi
+Focus      : Web Development, Android Development,
+             and Educational Technology
+Location   : Indonesia
+```
+
+I'm an Informatics and Computer Engineering Education student
+with a strong interest in software development and technology.
+
+I enjoy transforming ideas into useful digital products,
+building applications, exploring new technologies,
+and continuously improving my development skills.
+
+My goal is to create technology that is not only functional,
+but also useful, accessible, and meaningful.
+
+---
+
+## TECHNOLOGY & TOOLS
+
+### Programming Languages
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=php,js,kotlin,html,css&theme=dark" />
+</p>
+
+### Frameworks & Development
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=laravel,bootstrap,androidstudio,git,github,vscode&theme=dark" />
+</p>
+
+### Database & Other Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mysql,firebase,sqlite,postman,blender&theme=dark" />
+</p>
+
+---
+
+## FEATURED PROJECTS
+
+### 01 — RUANG PINTAR
+
+**E-Learning Management System**
+
+A web-based learning platform designed to support digital
+learning activities between administrators, lecturers,
+and students.
+
+- Role-based authentication
+- Learning material management
+- Course management
+- Assignment management
+
+`Laravel` `PHP` `MySQL` `Bootstrap`
+
+<a href="https://github.com/sahrialefendi/ruang-pintar">
+  <img src="https://img.shields.io/badge/VIEW%20PROJECT-FFFFFF?style=flat&logo=github&logoColor=000000" />
 </a>
 
-</td>
-</tr>
-</table>
+<br/>
+
+### 02 — RIAL KOST
+
+**Boarding House Management Application**
+
+An Android application concept for managing boarding house
+operations and resident information.
+
+- Resident registration
+- Admin verification
+- Room management
+- Firebase integration
+
+`Kotlin` `Android Studio` `Firebase` `Firestore`
+
+<a href="https://github.com/sahrialefendi/rial-kost">
+  <img src="https://img.shields.io/badge/VIEW%20PROJECT-FFFFFF?style=flat&logo=github&logoColor=000000" />
+</a>
+
+<br/>
+
+### 03 — PERSONAL PORTFOLIO
+
+**Personal Developer Portfolio**
+
+A personal website presenting my profile, skills,
+projects, and development journey.
+
+`HTML` `CSS` `JavaScript`
+
+<a href="https://sahrialefendi.github.io/Portofolio/">
+  <img src="https://img.shields.io/badge/VISIT%20WEBSITE-FFFFFF?style=flat&logo=googlechrome&logoColor=000000" />
+</a>
 
 ---
 
-<!-- GITHUB ANALYTICS -->
-## 04 / GITHUB ANALYTICS
+## GITHUB STATISTICS
 
 <div align="center">
 
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=sahrialefendi&show_icons=true&hide_border=true&bg_color=071B30&title_color=38BDF8&icon_color=38BDF8&text_color=DCEBFA&rank_icon=github" alt="GitHub Statistics"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=sahrialefendi&show_icons=true&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=BDBDBD&icon_color=FFFFFF&rank_icon=github" />
 
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sahrialefendi&layout=compact&hide_border=true&bg_color=071B30&title_color=38BDF8&text_color=DCEBFA" alt="Top Languages"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sahrialefendi&layout=compact&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=BDBDBD" />
 
-</div>
+<br/><br/>
 
-<div align="center">
-
-  <h3>CONTRIBUTION ACTIVITY</h3>
-
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sahrialefendi&bg_color=071B30&color=DCEBFA&line=38BDF8&point=FFFFFF&area=true&hide_border=true" alt="Contribution Activity"/>
-
-</div>
-
----
-
-<!-- FOCUS -->
-## 05 / CURRENT FOCUS
-
-| AREA | CURRENT INTEREST |
-|:--|:--|
-| Mobile Development | Kotlin · Android |
-| Web Development | PHP · Laravel |
-| Backend & Database | Firebase · MySQL |
-| Software Engineering | Application Development |
-| Educational Technology | Digital Learning Solutions |
-
----
-
-<!-- CONNECT -->
-## 06 / LET'S CONNECT
-
-<div align="center">
-
-  **Have an idea or an interesting project? Let's connect.**
-
-  <br/>
-
-  <a href="https://sahrialefendi.github.io/Portofolio/">
-    <img src="https://img.shields.io/badge/PERSONAL%20WEBSITE-1686D9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/>
-  </a>
-
-  <a href="https://www.linkedin.com/in/sahrial-efendi-965ba2351/">
-    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-
-  <a href="https://github.com/sahrialefendi">
-    <img src="https://img.shields.io/badge/GITHUB-163A63?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=sahrialefendi&theme=dark&hide_border=true&background=000000&ring=FFFFFF&fire=AAAAAA&currStreakLabel=FFFFFF" width="70%" />
 
 </div>
 
 ---
 
-<!-- FOOTER -->
+## CURRENT FOCUS
+
+- Improving my software engineering skills.
+- Building modern web applications with Laravel.
+- Developing Android applications with Kotlin.
+- Exploring Firebase and database technologies.
+- Learning more about educational technology.
+- Creating useful digital products.
+
+---
+
+## LET'S CONNECT
+
 <div align="center">
 
-  ### BUILD WITH PURPOSE. CREATE WITH IMPACT.
+<a href="https://sahrialefendi.github.io/Portofolio/">
+  <img src="https://img.shields.io/badge/PORTFOLIO-FFFFFF?style=flat&logo=googlechrome&logoColor=000000" />
+</a>
+<a href="https://github.com/sahrialefendi">
+  <img src="https://img.shields.io/badge/GITHUB-333333?style=flat&logo=github&logoColor=FFFFFF" />
+</a>
+<a href="https://www.linkedin.com/in/sahrial-efendi-965ba2351/">
+  <img src="https://img.shields.io/badge/LINKEDIN-333333?style=flat&logo=linkedin&logoColor=FFFFFF" />
+</a>
 
-  <sub>SOFTWARE DEVELOPMENT · TECHNOLOGY · EDUCATION</sub>
+<br/><br/>
 
-  <br/><br/>
+**Thanks for visiting my profile.**
 
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:38C8F5,45:087CA7,100:061426&height=120&section=footer" alt="Blue Footer"/>
+*Keep learning. Keep building. Keep creating.*
 
-  **© 2026 SAHRIAL EFENDI**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:303030,50:171717,100:050505&height=100&section=footer" width="100%" />
 
 </div>
