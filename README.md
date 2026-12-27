@@ -22,7 +22,7 @@ I'm a Software Developer and Developer & Educator enthusiast who enjoys building
 
 ---
 
-🛠️ Technologies & Tools
+## 🛠️ Technologies & Tools
 
 **Web Development**
 
