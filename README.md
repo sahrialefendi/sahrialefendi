@@ -87,15 +87,6 @@ Personal website showcasing my profile, projects, and development journey.
 
 ---
 
-## 📊 GitHub Statistics
-
-<p align="center">
-<img height="150" src="https://github-readme-stats.vercel.app/api?username=sahrialefendi&show_icons=true&hide_border=true&bg_color=00000000&title_color=FFFFFF&text_color=CCCCCC&icon_color=FFFFFF&include_all_commits=true" />
-<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sahrialefendi&layout=compact&hide_border=true&bg_color=00000000&title_color=FFFFFF&text_color=CCCCCC" />
-</p>
-
----
-
 ## 🎯 Current Focus
 
 - Web Application Development
